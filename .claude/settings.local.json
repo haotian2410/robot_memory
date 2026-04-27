@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(conda create *)",
+      "Bash(conda config *)",
+      "Bash(conda run *)",
+      "Bash(C:\\\\ProgramData\\\\miniconda3\\\\envs\\\\spatial_mem\\\\python.exe *)",
+      "Bash(C:/ProgramData/miniconda3/envs/spatial_mem/python.exe *)",
+      "Bash(MINIMAX_API_KEY=test C:/ProgramData/miniconda3/envs/spatial_mem/python.exe *)",
+      "Bash(export MINIMAX_API_KEY)",
+      "Bash(\"C:/ProgramData/miniconda3/envs/spatial_mem/python.exe\" \"F:/lhtProject/Python/memory/test_minimax.py\")",
+      "Bash(printenv)",
+      "Bash(powershell.exe *)",
+      "Bash(conda env *)"
+    ]
+  }
+}

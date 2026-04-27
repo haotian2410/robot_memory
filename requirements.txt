@@ -1,0 +1,9 @@
+anthropic>=0.40.0
+numpy>=1.24.0
+Pillow>=10.0.0
+PyYAML>=6.0
+scipy>=1.11.0
+open3d
+numpy
+pyyaml
+pillow

@@ -1,0 +1,26 @@
+llm:
+  model: claude-opus-4-7
+  max_tokens: 1024
+
+camera:
+  width: 640
+  height: 480
+  fx: 525.0
+  fy: 525.0
+  cx: 319.5
+  cy: 239.5
+
+depth:
+  scale: 1000.0
+  max: 5.0
+
+voxel:
+  size: 0.03
+  block_resolution: 16
+  block_count: 50000
+
+paths:
+  raw_frames_dir: "memory/raw/frames"
+  world_dir: "memory/world"
+  state_dir: "memory/state"
+  wiki_dir: "memory/wiki"
